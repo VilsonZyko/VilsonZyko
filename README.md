@@ -1,7 +1,7 @@
 <div align="center"><b>Welcome!</b></div>
 <br>
 <div align="center">
-  <a href="https://github.com/DiceMasterIO">
-    <img src="https://avatars.githubusercontent.com/u/131033846?s=400&u=62c8b7199fb967f64c05d224f2f8d77990aa08d5&v=4" alt="DiceMasterIO">
+  <a href="https://voxelog.com/">
+    <img src="https://c10.patreonusercontent.com/4/patreon-media/p/user/230058727/6cb93f58550444cda56c93398ad436d6/eyJoIjoxMDgwLCJ3IjoxMDgwfQ%3D%3D/4.png?token-hash=quac0arUbtt5u_0dcLkBv9YXDcnLOfaJS1BT3V-UBqQ%3D&token-time=1797379200">
   </a>
 </div>

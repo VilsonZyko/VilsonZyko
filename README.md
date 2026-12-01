@@ -1,4 +1,4 @@
-<div align="center"><b>Welcome!</b></div>
+<div align="center"><b>Building Voxelog</b></div>
 <br>
 <div align="center">
   <a href="https://voxelog.com/">
